@@ -100,10 +100,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4.	Type in the value of 10mm on both side. 
 5.	Press ENTER to accept the value.
 
+## INPUT
+
+<img width="417" height="383" alt="198523331-05ace360-502b-4569-b9b4-31c60e3cd554" src="https://github.com/user-attachments/assets/d1142a5a-bf10-4f76-957c-43bb012ba8d9" />
+
 ## SKETCHS
 
 <img width="1920" height="1032" alt="EX-2 2" src="https://github.com/user-attachments/assets/8f0705aa-872b-4665-953e-4775cd5b8377" />
-
 
 ## OUTPUT
 
